@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shri Bala Ji Traders — quality products, dependable service and business enquiries.">
+  <meta name="theme-color" content="#111111">
+  <title>Shri Bala Ji Traders | Quality & Trust</title>
+  <style>
+    :root{--black:#101010;--gold:#d6ad52;--cream:#f7f4ed;--muted:#bdb8ad}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:#191919;line-height:1.6}
+    a{color:inherit;text-decoration:none}.topbar{background:#080808;color:#eee;padding:9px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--black);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #333}
+    .nav{max-width:1150px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}
+    .logo{width:45px;height:45px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:19px}
+    .brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px}
+    nav{display:flex;gap:23px;align-items:center;font-size:14px}nav a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #555;color:white;border-radius:8px;padding:8px 11px}
+    .hero{background:linear-gradient(110deg,rgba(0,0,0,.94),rgba(0,0,0,.72)),radial-gradient(circle at 80% 20%,#80652d,#151515 55%);color:white;padding:90px 22px 100px}
+    .hero-inner{max-width:1100px;margin:auto}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:16px 0;max-width:750px}
+    .hero p{color:#ddd;max-width:590px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:5px;font-weight:bold;background:var(--gold);color:#17130a}
+    .btn.outline{border:1px solid var(--gold);background:transparent;color:var(--gold)}
+    section{padding:68px 22px}.wrap{max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:35px}
+    .section-head .eyebrow{color:#9b762b}.section-head h2{font-size:34px;margin:8px 0}.section-head p{color:#666;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+    .about-panel{background:#171717;color:white;padding:34px;border-radius:10px;border-left:4px solid var(--gold)}
+    .about-panel strong{color:var(--gold)}.about-copy p{color:#555}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+    .stat{background:#f0e9d9;padding:15px;border-radius:8px;text-align:center}.stat b{display:block;font-size:22px;color:#8a6725}
+    .products{background:#eee9df}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px #0000000c}
+    .product-art{height:150px;background:linear-gradient(135deg,#252525,#64502b);display:grid;place-items:center;color:#f0d28b;font-size:38px}
+    .card-body{padding:20px}.card h3{margin:0 0 7px}.card p{color:#666;font-size:14px;margin:0 0 15px}
+    .tag{font-size:11px;letter-spacing:1px;color:#8a6725;font-weight:bold;text-transform:uppercase}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-box{background:#171717;color:white;border-radius:10px;padding:28px}
+    .contact-box h3{color:var(--gold);margin-top:0}.contact-box p{color:#ddd}.contact-form{display:grid;gap:12px}
+    input,textarea{width:100%;padding:13px;border:1px solid #d4d0c7;border-radius:6px;font:inherit;background:white}
+    textarea{min-height:110px;resize:vertical}.contact-form button{border:0;cursor:pointer;font:inherit}
+    footer{background:#090909;color:#bbb;padding:25px 22px;text-align:center;font-size:13px}
+    footer strong{color:var(--gold)}
+    @media(max-width:760px){.nav{flex-wrap:wrap}.menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:8px 0 12px}nav.open{display:flex}.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{padding:70px 22px}.stats{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.cards{grid-template-columns:1fr}.topbar{justify-content:center;text-align:center}.brand{font-size:14px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>SHRI BALA JI TRADERS</span><span>Quality • Trust • Service</span></div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="logo">SB</span><span>SHRI BALA JI TRADERS<small>QUALITY & TRUST</small></span></a>
+      <button class="menu" id="menuBtn" aria-label="Open navigation">☰ Menu</button>
+      <nav id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home"><div class="hero-inner">
+      <div class="eyebrow">Welcome to our business</div>
+      <h1>Built on quality.<br><span style="color:var(--gold)">Driven by trust.</span></h1>
+      <p>Welcome to Shri Bala Ji Traders. We believe in dependable products, honest service and long-term business relationships.</p>
+      <div class="actions"><a class="btn" href="#products">Explore Products</a><a class="btn outline" href="#contact">Contact Us</a></div>
+    </div></section>
+    <section id="about"><div class="wrap about-grid">
+      <div class="about-copy"><div class="eyebrow">Who we are</div><h2>About Shri Bala Ji Traders</h2>
+        <p>We are committed to serving our customers with quality products and reliable support. Our goal is to make every business interaction simple, transparent and dependable.</p>
+        <p>Update this section with your company history, the products you deal in and the areas you serve.</p>
+        <div class="stats"><div class="stat"><b>Quality</b><span>Products</span></div><div class="stat"><b>Trust</b><span>Relationships</span></div><div class="stat"><b>Care</b><span>Service</span></div></div>
+      </div>
+      <div class="about-panel"><div class="eyebrow">Our promise</div><h2>Business you can count on.</h2><p>We focus on <strong>quality, fair dealing and customer satisfaction</strong> — every day.</p><p>Thank you for choosing Shri Bala Ji Traders.</p></div>
+    </div></section>
+    <section class="products" id="products"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we offer</div><h2>Our Products</h2><p>Add your actual product names, photos and details here.</p></div>
+      <div class="cards">
+        <article class="card"><div class="product-art">◆</div><div class="card-body"><div class="tag">Product category 01</div><h3>Product Name One</h3><p>Write a short description of this product and its key features.</p><a class="tag" href="#contact">Enquire now →</a></div></article>
+        <article class="card"><div class="product-art">◈</div><div class="card-body"><div class="tag">Product category 02</div><h3>Product Name Two</h3><p>Write a short description of this product and its key features.</p><a class="tag" href="#contact">Enquire now →</a></div></article>
+        <article class="card"><div class="product-art">✦</div><div class="card-body"><div class="tag">Product category 03</div><h3>Product Name Three</h3><p>Write a short description of this product and its key features.</p><a class="tag" href="#contact">Enquire now →</a></div></article>
+      </div>
+    </div></section>
+    <section id="contact"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact Us</h2><p>Have a question or need product information? Send us an enquiry.</p></div>
+      <div class="contact-grid">
+        <div class="contact-box"><h3>Shri Bala Ji Traders</h3><p><strong>Address:</strong> Add your business address here</p><p><strong>Phone:</strong> Add your phone number here</p><p><strong>Email:</strong> Add your business email here</p><p><strong>Business hours:</strong> Add your opening hours</p><p style="font-size:13px;color:#aaa">Replace these sample details with your correct business contact information before publishing.</p></div>
+        <form class="contact-form" id="enquiryForm"><input id="customerName" placeholder="Your name" required><input id="customerPhone" type="tel" placeholder="Your phone number"><textarea id="customerMessage" placeholder="What would you like to know?" required></textarea><button class="btn" type="submit">Send enquiry on WhatsApp</button><small style="color:#777">Set your WhatsApp number in the website settings before using this form.</small></form>
+      </div>
+    </div></section>
+  </main>
+  <footer>© <span id="year"></span> <strong>Shri Bala Ji Traders</strong>. All rights reserved.</footer>
+  <script>
+    // IMPORTANT: Replace 910000000000 with your WhatsApp number including country code.
+    // Example for India: 919876543210 (no + sign or spaces).
+    const WHATSAPP_NUMBER = "910000000000";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+    document.getElementById("enquiryForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      if (WHATSAPP_NUMBER === "910000000000") {
+        alert("Please add your real WhatsApp number in index.html before using the enquiry form.");
+        return;
+      }
+      const message = `Website enquiry from ${document.getElementById("customerName").value} (${document.getElementById("customerPhone").value}): ${document.getElementById("customerMessage").value}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+    });
+  </script>
+</body>
+</html>
